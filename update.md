@@ -42,3 +42,8 @@ user = root
 password = root
 database = dujiaoka_2
 ```
+### 三、执行迁移数据库命令
+核对配置文件没有问题以后，使用以下命令执行数据库迁移：   
+```shell
+./dujiaoka-tools mvtt
+```
