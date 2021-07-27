@@ -1,1 +1,25 @@
-待更新...
+## 1.8.2更新2.x版本教程
+
+### 一、安装2.x
+如果你当前使用的是1.8.2版本，想迁移至2.x版本。  
+首先第一步去安装最新的2.x版本系统。  
+记得新建一个网站和数据库安装2.x版本，安装完成以后不要在2.x版本做任何新增删除操作，以免迁移失败！！  
+
+[2.x版本宝塔安装教程](https://github.com/assimon/dujiaoka/wiki/2.x_bt_install)
+
+### 二、下载独角数卡工具箱
+
+然后将编译好的独角数卡工具箱下载至你的服务器。   
+[https://github.com/assimon/dujiaoka-tools/releases](https://github.com/assimon/dujiaoka-tools/releases)
+
+我这里以我的centos服务器系统举例，请下载对应自己操作系统的发行版本。    
+一般的linux服务器按照我的操作来即可！   
+[![W4agJA.png](https://z3.ax1x.com/2021/07/27/W4agJA.png)](https://imgtu.com/i/W4agJA)
+
+命令参考(不要复制#号及后面的内容)：    
+```shell
+cd /tmp  # 进入临时目录
+wget https://github.com/assimon/dujiaoka-tools/releases/download/v1.0.0/dujiaoka-tools_v1.0.0_build_Linux_x86_64.tar.gz # 下载工具压缩包
+tar -xvzf dujiaoka-tools_v1.0.0_build_Linux_x86_64.tar.gz # 解压工具包
+chmod +x dujiaoka-tools #给予执行权限
+```
