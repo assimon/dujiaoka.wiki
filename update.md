@@ -21,5 +21,6 @@
 cd /tmp  # 进入临时目录
 wget https://github.com/assimon/dujiaoka-tools/releases/download/v1.0.0/dujiaoka-tools_v1.0.0_build_Linux_x86_64.tar.gz # 下载工具压缩包
 tar -xvzf dujiaoka-tools_v1.0.0_build_Linux_x86_64.tar.gz # 解压工具包
-chmod +x dujiaoka-tools #给予执行权限
+chmod +x dujiaoka-tools # 给予执行权限
 ```
+
