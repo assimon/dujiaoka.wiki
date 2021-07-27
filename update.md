@@ -16,11 +16,29 @@
 一般的linux服务器按照我的操作来即可！   
 [![W4agJA.png](https://z3.ax1x.com/2021/07/27/W4agJA.png)](https://imgtu.com/i/W4agJA)
 
-命令参考(不要复制#号及后面的内容)：    
+shell命令参考(不要复制#号及后面的内容)：    
 ```shell
-cd /tmp  # 进入临时目录
-wget https://github.com/assimon/dujiaoka-tools/releases/download/v1.0.0/dujiaoka-tools_v1.0.0_build_Linux_x86_64.tar.gz # 下载工具压缩包
-tar -xvzf dujiaoka-tools_v1.0.0_build_Linux_x86_64.tar.gz # 解压工具包
-chmod +x dujiaoka-tools # 给予执行权限
+cd /tmp  # 1.进入临时目录
+wget https://github.com/assimon/dujiaoka-tools/releases/download/v1.0.0/dujiaoka-tools_v1.0.0_build_Linux_x86_64.tar.gz # 2.下载工具压缩包
+tar -xvzf dujiaoka-tools_v1.0.0_build_Linux_x86_64.tar.gz # 3.解压工具包
+chmod +x dujiaoka-tools # 4.给予执行权限
+mkdir -p conf && cd conf && touch config.ini # 5.同级目录下新建conf/config.ini文件
 ```
+将以下配置信息保存至`config.ini`文件。
+```ini
+# 这里配置1.x版本的独角数卡数据库信息
+[migrate_old_db]
+host = 127.0.0.1
+port = 3306
+user = root
+password = root
+database = dujiao_old
 
+# 这里配置2.x版本的独角数卡数据库信息
+[migrate_new_db]
+host = 127.0.0.1
+port = 3306
+user = root
+password = root
+database = dujiaoka_2
+```
