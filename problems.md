@@ -93,7 +93,7 @@ hyper   有github @bimoe用户贡献
 | paysapi | 商户号 | 空 | 密钥 |  |
 | 易支付 | 易支付 | 易支付请求网址 | 密钥 | 记得网址后面加/submit.php，不然请求没有作用！例如http://xxx.com/submit.php |
 | V免签 | V免签通讯密钥 | 空 | V免签地址 |  |
-| Paypal| 应用Client ID|空|Secret||
+| Paypal| 商家账号，一般是邮箱 |应用Client ID|Secret||
 
 
 ## 后台登录出现0err
