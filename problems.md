@@ -85,6 +85,7 @@ hyper   有github @bimoe用户贡献
 
 | 支付选项 | 商户id | 商户key | 商户密钥 | 备注 |
 | :-----| :----- | :----- | :----- | :----- |
+| Epusdt | api接口认证token	 | 空 | epusdt收银台地址+/api/v1/order/create-transaction| 如果独角数卡和epusdt在同一服务器则填写`127.0.0.1`不要填域名，例如`http://127.0.0.1:8000/api/v1/order/create-transaction` |
 | 支付宝官方(当面付、PC、wap)	 | 支付宝开放平台应用appid	 | 支付宝公钥 | 商户私钥 |  |
 | payjs | payjs商户号(mchid)	 | 空 | payjs密钥 |  |
 | 码支付 | 平台商户号	| 码支付请求网址 | 密钥 | 市面上太多码支付了，直接将支付接口网址填入商户key就行。只要加密方式一样的就能发起支付，不行就不行了。懒得一家一家对接了 |
